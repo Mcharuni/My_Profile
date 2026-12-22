@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Mettem Charuni - Computer Science and Engineering Student, Aspiring Data Scientist, and Web Developer showcasing projects, skills, education, and experience.">
+    <meta name="keywords" content="Mettem Charuni, Software Engineer, Portfolio, Data Scientist, Web Developer, Computer Science, Prathyusha Engineering College">
+    <meta name="author" content="Mettem Charuni">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Mettem Charuni | Software Engineer & Data Science Portfolio">
+    <meta property="og:description" content="Personal portfolio of Mettem Charuni featuring Data Science, Web Development, and IoT projects.">
+    <meta property="og:type" content="website">
+    
+    <title>Mettem Charuni | Software Engineer Portfolio</title>
+    
+    <!-- Google Fonts: Poppins & Fira Code -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor Glow -->
+    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="logo-box">
+                <span class="logo-text">MC</span>
+            </div>
+            <div class="loader-bar-bg">
+                <div class="loader-bar"></div>
+            </div>
+            <p class="loader-status">Initializing Workspace...</p>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <nav class="navbar container" aria-label="Main Navigation">
+            <a href="#home" class="nav-logo" aria-label="Mettem Charuni Home">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">MC</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links" role="menubar">
+                <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+                <li role="none"><a href="#education" class="nav-link" role="menuitem">Education</a></li>
+                <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
+                <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+                <li role="none"><a href="#certifications" class="nav-link" role="menuitem">Certifications</a></li>
+                <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light theme">
+                    <i class="fa-solid fa-moon" id="theme-icon"></i>
+                </button>
+
+                <button class="hamburger-btn" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <canvas id="particle-canvas" class="particle-canvas"></canvas>
+            
+            <div class="container hero-container">
+                <div class="hero-grid">
+                    <div class="hero-content reveal">
+                        <div class="badge-pill">
+                            <span class="pulse-dot"></span> Available for Internships & Projects
+                        </div>
+                        <h1 class="hero-title">
+                            Hi, I'm <span class="gradient-text">Charuni Mettem</span>
+                        </h1>
+                        <h2 class="hero-subtitle">
+                            <span class="gradient-text">Aspiring Data Scientist &amp; AI/NLP Developer</span>
+                            <span class="hero-dept">B.Tech &ndash; Computer Science &amp; Engineering (2024&ndash;2028)</span>
+                        </h2>
+                        
+                        <div class="typing-container">
+                            <span class="typing-prefix">I am an </span>
+                            <span id="typing-text" class="typing-text"></span>
+                            <span class="typing-cursor">|</span>
+                        </div>
+
+                        <p class="hero-bio">
+                            Aspiring Data Scientist and AI/NLP Developer pursuing B.Tech CSE, experienced in building predictive analytics models, speech/text NLP pipelines, IoT disaster-monitoring systems, full-stack MERN applications, and automated agentic workflows using Python to deliver scalable, real-world solutions.
+                        </p>
+
+                        <div class="hero-cta-group">
+                            <a href="#projects" class="btn btn-primary">
+                                <i class="fa-solid fa-code"></i> View Projects
+                            </a>
+                            <a href="#contact" class="btn btn-secondary">
+                                <i class="fa-solid fa-paper-plane"></i> Contact Me
+                            </a>
+                            <a href="resume.html" target="_blank" class="btn btn-glass" id="resume-download-btn" title="View / Download Resume">
+                                <i class="fa-solid fa-file-arrow-down"></i> Resume
+                            </a>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://github.com/Mcharuni" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/charuni-m-093a29349/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:mettemcharuni@gmail.com" class="social-icon" aria-label="Send Email">
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-card-wrapper reveal">
+                        <div class="glass-card profile-card" id="profile-card">
+                            <div class="profile-img-container">
+                                <div class="profile-glow-ring"></div>
+                                <img src="assets/profile-photo.jpg" alt="Charuni Mettem" class="profile-placeholder-avatar profile-real-photo">
+                                <span class="status-indicator" title="Active & Ready to Connect"></span>
+                            </div>
+
+                            <div class="profile-card-info">
+                                <h3 class="profile-name">Charuni Mettem</h3>
+                                <p class="profile-tag">B.Tech CSE @ Prathyusha Engineering College</p>
+                                <p class="profile-location"><i class="fa-solid fa-location-dot"></i> Nellore, Andhra Pradesh, India</p>
+                                
+                                <div class="tech-stack-pills">
+                                    <span class="pill"><i class="fa-brands fa-python"></i> Python</span>
+                                    <span class="pill"><i class="fa-brands fa-java"></i> Java</span>
+                                    <span class="pill"><i class="fa-solid fa-database"></i> SQL &amp; MongoDB</span>
+                                    <span class="pill"><i class="fa-solid fa-brain"></i> Data Science &amp; AI</span>
+                                    <span class="pill"><i class="fa-solid fa-layer-group"></i> MERN Stack</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About Section">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">Get To Know Me</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="glass-card about-bio-card reveal">
+                        <div class="card-icon-header">
+                            <i class="fa-solid fa-user-gear"></i>
+                            <h3>Professional Overview</h3>
+                        </div>
+                        <p class="about-text">
+                            Hello! I'm <strong>Charuni Mettem</strong>, a Computer Science and Engineering (B.Tech CSE) student at <strong>Prathyusha Engineering College, Thiruvallur</strong>. I am an aspiring Data Scientist and AI/NLP Developer experienced in building predictive analytics models, speech/text NLP pipelines, IoT disaster-monitoring prototypes, and automated agentic workflows.
+                        </p>
+                        <p class="about-text">
+                            Alongside AI and analytics, I build scalable full-stack MERN web applications—from verified public awareness portals to task managers and e-commerce storefronts—while sharpening my DSA problem-solving skills in Python &amp; Java on LeetCode.
+                        </p>
+                        <div class="key-highlights">
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Data Science Intern (OneYes InfoTech) — Healthcare Predictive Analytics</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Smart India Hackathon (SIH) 2026 Team Leader — 6-member StormSentinel team</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>ACM Student Chapter Secretary &amp; active LeetCode DSA solver (Python &amp; Java)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="glass-card stat-card reveal">
+                            <div class="stat-icon-wrapper">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                            <div class="stat-details">
+                                <span class="stat-number" data-target="7.81" data-decimals="2">0.00</span>
+                                <span class="stat-label">Current CGPA</span>
+                            </div>
+                        </div>
+
+                        <div class="glass-card stat-card reveal">
+                            <div class="stat-icon-wrapper">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div class="stat-details">
+                                <span class="stat-number" data-target="88.3" data-decimals="1">0.0</span><span class="stat-unit">%</span>
+                                <span class="stat-label">Class XII Score</span>
+                            </div>
+                        </div>
+
+                        <div class="glass-card stat-card reveal">
+                            <div class="stat-icon-wrapper">
+                                <i class="fa-solid fa-diagram-project"></i>
+                            </div>
+                            <div class="stat-details">
+                                <span class="stat-number" data-target="7">0</span><span class="stat-unit">+</span>
+                                <span class="stat-label">Projects Built</span>
+                            </div>
+                        </div>
+
+                        <div class="glass-card stat-card reveal">
+                            <div class="stat-icon-wrapper">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+                            <div class="stat-details">
+                                <span class="stat-text-val">SIH '26</span>
+                                <span class="stat-label">Team Leader</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">Technical Expertise</span>
+                    <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-categories-grid">
+                    <!-- Programming Languages -->
+                    <div class="glass-card skill-category-card reveal">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span><i class="fa-brands fa-python"></i> Python</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="progress-bg">
+                                    <div class="progress-bar" data-progress="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span><i class="fa-brands fa-java"></i> Java</span>
+                                    <span class="skill-percentage">82%</span>
+                                </div>
+                                <div class="progress-bg">
+                                    <div class="progress-bar" data-progress="82%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span><i class="fa-solid fa-c"></i> C &amp; SQL</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="progress-bg">
+                                    <div class="progress-bar" data-progress="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="resume-skill-chips">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">C</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <!-- Data Science & AI -->
+                    <div class="glass-card skill-category-card reveal">
+                        <div class="category-header">
+                            <i class="fa-solid fa-brain"></i>
+                            <h3>Data Science &amp; AI</h3>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span><i class="fa-solid fa-chart-line"></i> Pandas, NumPy &amp; Matplotlib</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="progress-bg">
+                                    <div class="progress-bar" data-progress="88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span><i class="fa-solid fa-network-wired"></i> Scikit-Learn &amp; Machine Learning</span>
+                                    <span class="skill-percentage">84%</span>
+                                </div>
+                                <div class="progress-bg">
+                                    <div class="progress-bar" data-progress="84%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span><i class="fa-solid fa-robot"></i> NLP, Generative &amp; Agentic AI</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="progress-bg">
+                                    <div class="progress-bar" data-progress="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="resume-skill-chips">
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Generative AI</span>
+                            <span class="tech-tag">Agentic AI</span>
+                            <span class="tech-tag">Prompt Engineering</span>
+                        </div>
+                    </div>
+
+                    <!-- Web, IoT & Automation -->
+                    <div class="glass-card skill-category-card reveal">
+                        <div class="category-header">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            <h3>Web, IoT &amp; Automation</h3>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span><i class="fa-brands fa-html5"></i> HTML5, CSS3 &amp; Bootstrap</span>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                                <div class="progress-bg">
+                                    <div class="progress-bar" data-progress="92%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span><i class="fa-brands fa-react"></i> React.js, Node.js &amp; Express</span>
+                                    <span class="skill-percentage">84%</span>
+                                </div>
+                                <div class="progress-bg">
+                                    <div class="progress-bar" data-progress="84%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="resume-skill-chips">
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">n8n Automation</span>
+                            <span class="tech-tag">AI Agents</span>
+                            <span class="tech-tag">IoT &amp; ESP32</span>
+                            <span class="tech-tag">Embedded Systems</span>
+                        </div>
+                    </div>
+
+                    <!-- Databases & Developer Tools -->
+                    <div class="glass-card skill-category-card reveal">
+                        <div class="category-header">
+                            <i class="fa-solid fa-database"></i>
+                            <h3>Databases &amp; Developer Tools</h3>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span><i class="fa-solid fa-table"></i> MySQL, PostgreSQL &amp; MongoDB</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="progress-bg">
+                                    <div class="progress-bar" data-progress="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span><i class="fa-brands fa-git-alt"></i> Git, GitHub, Colab &amp; VS Code</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="progress-bg">
+                                    <div class="progress-bar" data-progress="90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="resume-skill-chips">
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Git &amp; GitHub</span>
+                            <span class="tech-tag">Google Colab</span>
+                            <span class="tech-tag">VS Code</span>
+                        </div>
+                    </div>
+
+                    <!-- Core CS & Soft Skills -->
+                    <div class="glass-card skill-category-card full-width-card reveal">
+                        <div class="category-header">
+                            <i class="fa-solid fa-microchip"></i>
+                            <h3>Core CS &amp; Professional Soft Skills</h3>
+                        </div>
+                        <div class="interest-tags">
+                            <div class="interest-pill"><i class="fa-solid fa-diagram-next"></i> Data Structures &amp; Algorithms</div>
+                            <div class="interest-pill"><i class="fa-solid fa-cubes"></i> OOP</div>
+                            <div class="interest-pill"><i class="fa-solid fa-server"></i> DBMS</div>
+                            <div class="interest-pill"><i class="fa-solid fa-people-group"></i> Team Leadership</div>
+                            <div class="interest-pill"><i class="fa-solid fa-list-check"></i> Project Management</div>
+                            <div class="interest-pill"><i class="fa-solid fa-file-lines"></i> Technical Documentation</div>
+                            <div class="interest-pill"><i class="fa-solid fa-handshake"></i> Teamwork</div>
+                            <div class="interest-pill"><i class="fa-solid fa-briefcase"></i> Google Workspace &amp; MS Office</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">Academic Background</span>
+                    <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- B.Tech -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-date">2024 &mdash; 2028</div>
+                        <div class="glass-card timeline-content">
+                            <span class="status-badge current">Current Enrollment</span>
+                            <h3 class="timeline-title">B.Tech &ndash; Computer Science &amp; Engineering</h3>
+                            <h4 class="timeline-institution">Prathyusha Engineering College, Thiruvallur</h4>
+                            <p class="timeline-dept">Department of Computer Science and Engineering</p>
+                            
+                            <div class="timeline-details-grid">
+                                <div class="t-detail">
+                                    <span class="t-label">Current Status:</span>
+                                    <span class="t-val">5th Semester</span>
+                                </div>
+                                <div class="t-detail">
+                                    <span class="t-label">Academic Grade:</span>
+                                    <span class="t-val highlight">CGPA 7.81</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Class XII -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+                        <div class="timeline-date">2022 &mdash; 2024</div>
+                        <div class="glass-card timeline-content">
+                            <span class="status-badge completed-edu">Completed</span>
+                            <h3 class="timeline-title">Class XII (Higher Secondary)</h3>
+                            <h4 class="timeline-institution">Narayana Junior College, Nellore</h4>
+                            <div class="timeline-details-grid">
+                                <div class="t-detail">
+                                    <span class="t-label">Final Score:</span>
+                                    <span class="t-val highlight">88.3%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Class X -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+                        <div class="timeline-date">2021 &mdash; 2022</div>
+                        <div class="glass-card timeline-content">
+                            <span class="status-badge completed-edu">Completed</span>
+                            <h3 class="timeline-title">Class X (Secondary School)</h3>
+                            <h4 class="timeline-institution">BVNR ZP High School, Kaluvoya</h4>
+                            <div class="timeline-details-grid">
+                                <div class="t-detail">
+                                    <span class="t-label">Final Score:</span>
+                                    <span class="t-val highlight">88.67%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">Work & Leadership</span>
+                    <h2 class="section-title">My <span class="gradient-text">Experience</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Experience Item 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <div class="timeline-date">Completed August 2026</div>
+                        <div class="glass-card timeline-content">
+                            <div class="card-top-bar">
+                                <span class="status-badge completed-edu">
+                                    <i class="fa-solid fa-circle-check"></i> Completed Internship
+                                </span>
+                            </div>
+                            <h3 class="timeline-title">Data Science Intern</h3>
+                            <h4 class="timeline-institution">OneYes InfoTech Solutions Pvt Ltd</h4>
+                            <p class="timeline-dept">Domain: Healthcare Predictive Analytics &bull; Stack: Python, Pandas, NumPy, Scikit-Learn</p>
+                            
+                            <ul class="resp-list">
+                                <li><i class="fa-solid fa-angle-right"></i> Built predictive analytics and anomaly detection pipelines to forecast ER patient arrival surges and flag early disease outbreak patterns.</li>
+                                <li><i class="fa-solid fa-angle-right"></i> Executed data preprocessing, exploratory data analysis (EDA), feature engineering, and model validation across structured review sprints.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 2: SIH 2026 Team Leader -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="timeline-date">2026 &bull; Smart India Hackathon</div>
+                        <div class="glass-card timeline-content">
+                            <span class="status-badge leadership">Hackathon Team Leader</span>
+                            <h3 class="timeline-title">Team Leader &mdash; StormSentinel</h3>
+                            <h4 class="timeline-institution">Smart India Hackathon (SIH) 2026</h4>
+                            <ul class="resp-list">
+                                <li><i class="fa-solid fa-angle-right"></i> Led a 6-member cross-disciplinary team (CSE &amp; ECE) building <strong>Baadh Suraksha</strong>, an urban flood nowcasting &amp; manhole safety prototype.</li>
+                                <li><i class="fa-solid fa-angle-right"></i> Drove end-to-end system architecture and hardware&ndash;software integration using ESP32 and water-level sensors.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 3 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </div>
+                        <div class="timeline-date">2026 &mdash; 2027</div>
+                        <div class="glass-card timeline-content">
+                            <span class="status-badge leadership">Leadership Role</span>
+                            <h3 class="timeline-title">ACM Secretary</h3>
+                            <h4 class="timeline-institution">PEC ACM Student Chapter</h4>
+                            
+                            <ul class="resp-list">
+                                <li><i class="fa-solid fa-angle-right"></i> Spearheaded and organized technical events, coding contests, and workshops.</li>
+                                <li><i class="fa-solid fa-angle-right"></i> Coordinated student community activities to foster a vibrant developer culture.</li>
+                                <li><i class="fa-solid fa-angle-right"></i> Promoted collaborative learning and peer-to-peer technical mentorship.</li>
+                                <li><i class="fa-solid fa-angle-right"></i> Active DSA problem solver in Python &amp; Java on LeetCode.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">Featured Portfolio</span>
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Highlighted Flagship Projects — All 4 in Equal Full-Width Spotlight Format -->
+                <!-- 1. SakhiSethu -->
+                <article class="glass-card capstone-spotlight reveal" id="project-capstone">
+                    <div class="capstone-media-col">
+                        <div class="capstone-badges-overlay">
+                            <span class="project-badge capstone-badge-featured">
+                                <i class="fa-solid fa-star"></i> Featured Capstone Project
+                            </span>
+                            <span class="project-badge status-completed capstone-badge-live">
+                                <span class="pulse-dot"></span> Live Deployed
+                            </span>
+                        </div>
+                        <div class="capstone-img-frame">
+                            <img src="assets/sakhisethu-preview.jpg" alt="SakhiSethu Women Support and Awareness Portal Preview" class="capstone-preview-img">
+                        </div>
+                    </div>
+
+                    <div class="capstone-body">
+                        <span class="capstone-kicker">01 &bull; MERN Stack &bull; Individual Capstone</span>
+                        <h3 class="capstone-title">SakhiSethu — <span class="gradient-text">Women Support &amp; Awareness Portal</span></h3>
+                        <p class="capstone-motto">&ldquo;Yatra naryantu pujyante ramante tatra devata&rdquo;</p>
+                        <p class="capstone-desc">
+                            A full-stack MERN Women Support &amp; Awareness Portal providing barrier-free, login-free public access to 20 verified Indian legal rights, central government welfare schemes, 24x7 toll-free helplines, and support organizations. Features a JWT &amp; bcrypt-protected Admin Dashboard for full CRUD management, a flagship National Initiatives spotlight, a Quick Exit safety feature, and MongoDB Atlas cloud deployment on Render.
+                        </p>
+
+                        <ul class="capstone-highlights">
+                            <li><i class="fa-solid fa-circle-check"></i> <span>20 fact-checked resources across Rights, Schemes, Helplines &amp; NGOs</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Secured REST API with JWT Bearer auth, bcrypt &amp; schema validation</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Single-service Render deployment with auto-seed &amp; responsive UI</span></li>
+                        </ul>
+
+                        <div class="project-tech-tags">
+                            <span class="tech-tag">MongoDB Atlas</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">React 19</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">JWT &amp; bcrypt</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">Render</span>
+                        </div>
+
+                        <div class="project-actions capstone-actions">
+                            <a href="https://sakhisethu.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/Mcharuni/SakhiSethu" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Task Management System (Full-Width Spotlight) -->
+                <article class="glass-card capstone-spotlight reveal" id="project-task-manager">
+                    <div class="capstone-media-col">
+                        <div class="capstone-badges-overlay">
+                            <span class="project-badge status-academic">
+                                <i class="fa-solid fa-layer-group"></i> Full-Stack Highlight
+                            </span>
+                            <span class="project-badge status-completed capstone-badge-live">
+                                <span class="pulse-dot"></span> Live Deployed
+                            </span>
+                        </div>
+                        <div class="capstone-img-frame capstone-svg-frame">
+                            <svg viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="capstone-svg-art">
+                                <rect width="640" height="400" fill="url(#tmg-bg)"/>
+                                <rect x="34" y="34" width="572" height="332" rx="18" fill="#0f172a" stroke="#00f2fe" stroke-width="1.8" opacity="0.96"/>
+                                <rect x="34" y="34" width="572" height="46" rx="18" fill="#16213a"/>
+                                <circle cx="62" cy="57" r="6" fill="#ef4444"/>
+                                <circle cx="82" cy="57" r="6" fill="#eab308"/>
+                                <circle cx="102" cy="57" r="6" fill="#22c55e"/>
+                                <text x="128" y="62" fill="#e2e8f0" font-size="15" font-family="Fira Code, monospace" font-weight="600">Task Management System — API &amp; Board</text>
+                                <!-- Stats strip -->
+                                <rect x="58" y="96" width="164" height="46" rx="10" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+                                <text x="74" y="116" fill="#94a3b8" font-size="11" font-family="Poppins, sans-serif">Pending</text>
+                                <text x="190" y="128" text-anchor="end" fill="#60a5fa" font-size="22" font-family="Fira Code, monospace" font-weight="700">08</text>
+                                <rect x="238" y="96" width="164" height="46" rx="10" fill="#1e293b" stroke="#facc15" stroke-width="1.2"/>
+                                <text x="254" y="116" fill="#94a3b8" font-size="11" font-family="Poppins, sans-serif">In Progress</text>
+                                <text x="370" y="128" text-anchor="end" fill="#facc15" font-size="22" font-family="Fira Code, monospace" font-weight="700">05</text>
+                                <rect x="418" y="96" width="164" height="46" rx="10" fill="#1e293b" stroke="#4ade80" stroke-width="1.2"/>
+                                <text x="434" y="116" fill="#94a3b8" font-size="11" font-family="Poppins, sans-serif">Completed</text>
+                                <text x="550" y="128" text-anchor="end" fill="#4ade80" font-size="22" font-family="Fira Code, monospace" font-weight="700">19</text>
+                                <!-- Kanban Columns -->
+                                <rect x="58" y="160" width="164" height="184" rx="12" fill="#131c31" stroke="#334155"/>
+                                <rect x="72" y="176" width="136" height="42" rx="8" fill="#1e293b"/>
+                                <rect x="82" y="188" width="90" height="8" rx="4" fill="#60a5fa"/>
+                                <rect x="82" y="203" width="60" height="6" rx="3" fill="#64748b"/>
+                                <rect x="72" y="228" width="136" height="42" rx="8" fill="#1e293b"/>
+                                <rect x="82" y="240" width="108" height="8" rx="4" fill="#94a3b8"/>
+                                <rect x="82" y="255" width="48" height="6" rx="3" fill="#64748b"/>
+                                <rect x="238" y="160" width="164" height="184" rx="12" fill="#131c31" stroke="#334155"/>
+                                <rect x="252" y="176" width="136" height="42" rx="8" fill="#1e293b"/>
+                                <rect x="262" y="188" width="96" height="8" rx="4" fill="#facc15"/>
+                                <rect x="262" y="203" width="68" height="6" rx="3" fill="#64748b"/>
+                                <rect x="252" y="228" width="136" height="42" rx="8" fill="#1e293b"/>
+                                <rect x="262" y="240" width="84" height="8" rx="4" fill="#00f2fe"/>
+                                <rect x="262" y="255" width="76" height="6" rx="3" fill="#64748b"/>
+                                <rect x="418" y="160" width="164" height="184" rx="12" fill="#131c31" stroke="#334155"/>
+                                <rect x="432" y="176" width="136" height="42" rx="8" fill="#1e293b"/>
+                                <rect x="442" y="188" width="102" height="8" rx="4" fill="#4ade80"/>
+                                <rect x="442" y="203" width="54" height="6" rx="3" fill="#64748b"/>
+                                <rect x="432" y="228" width="136" height="42" rx="8" fill="#1e293b"/>
+                                <rect x="442" y="240" width="88" height="8" rx="4" fill="#4ade80" opacity="0.8"/>
+                                <rect x="442" y="255" width="62" height="6" rx="3" fill="#64748b"/>
+                                <defs>
+                                    <linearGradient id="tmg-bg" x1="0" y1="0" x2="640" y2="400">
+                                        <stop stop-color="#071022"/>
+                                        <stop offset="1" stop-color="#172540"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="capstone-body">
+                        <span class="capstone-kicker">02 &bull; Node.js, Express &amp; MongoDB Atlas</span>
+                        <h3 class="capstone-title">Task Management <span class="gradient-text">System (Full-Stack)</span></h3>
+                        <p class="capstone-desc">
+                            A full-stack Task Management System REST API and responsive web interface built with Node.js, Express, and MongoDB Atlas. Supports creating, editing, completing, and deleting tasks with status/priority filtering, case-insensitive title search, creation/due-date sorting, live task statistics, and centralized error handling.
+                        </p>
+
+                        <ul class="capstone-highlights">
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Complete CRUD REST API persisted on MongoDB Atlas via Mongoose</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Filter by status &amp; priority, search by title &amp; sort by due date</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Dedicated statistics endpoint (<code>GET /api/tasks/stats</code>) &amp; validation</span></li>
+                        </ul>
+
+                        <div class="project-tech-tags">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">MongoDB Atlas</span>
+                            <span class="tech-tag">Mongoose</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">Postman</span>
+                            <span class="tech-tag">Render</span>
+                        </div>
+
+                        <div class="project-actions capstone-actions">
+                            <a href="https://task-management-system-qudc.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/Mcharuni/Task-management-system" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Blah Blah Store (Full-Width Spotlight) -->
+                <article class="glass-card capstone-spotlight reveal" id="project-blah-store">
+                    <div class="capstone-media-col">
+                        <div class="capstone-badges-overlay">
+                            <span class="project-badge status-academic">
+                                <i class="fa-brands fa-react"></i> React Storefront Highlight
+                            </span>
+                            <span class="project-badge status-completed">
+                                <i class="fa-solid fa-circle-check"></i> Completed Project
+                            </span>
+                        </div>
+                        <div class="capstone-img-frame capstone-svg-frame">
+                            <svg viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="capstone-svg-art">
+                                <rect width="640" height="400" fill="url(#bbs-bg)"/>
+                                <rect x="34" y="34" width="572" height="332" rx="18" fill="#0f172a" stroke="#60a5fa" stroke-width="1.8" opacity="0.96"/>
+                                <rect x="34" y="34" width="572" height="50" rx="18" fill="#182040"/>
+                                <text x="64" y="65" fill="#f8fafc" font-size="16" font-family="Poppins, sans-serif" font-weight="700">Blah Blah Store</text>
+                                <rect x="260" y="48" width="210" height="24" rx="12" fill="#0b1329" stroke="#334155"/>
+                                <text x="278" y="64" fill="#64748b" font-size="11" font-family="Poppins, sans-serif">Search products...</text>
+                                <circle cx="566" cy="59" r="14" fill="#00f2fe" opacity="0.18" stroke="#00f2fe"/>
+                                <text x="566" y="64" text-anchor="middle" fill="#00f2fe" font-size="12" font-family="Fira Code, monospace" font-weight="700">3</text>
+                                <!-- Category pills -->
+                                <rect x="58" y="100" width="58" height="24" rx="12" fill="#00f2fe"/>
+                                <text x="87" y="116" text-anchor="middle" fill="#0f172a" font-size="11" font-family="Poppins, sans-serif" font-weight="700">All</text>
+                                <rect x="124" y="100" width="88" height="24" rx="12" fill="#1e293b" stroke="#334155"/>
+                                <text x="168" y="116" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="Poppins, sans-serif">Electronics</text>
+                                <rect x="220" y="100" width="80" height="24" rx="12" fill="#1e293b" stroke="#334155"/>
+                                <text x="260" y="116" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="Poppins, sans-serif">Jewelery</text>
+                                <rect x="308" y="100" width="82" height="24" rx="12" fill="#1e293b" stroke="#334155"/>
+                                <text x="349" y="116" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="Poppins, sans-serif">Clothing</text>
+                                <!-- Product Cards -->
+                                <rect x="58" y="142" width="164" height="200" rx="14" fill="#131c31" stroke="#334155"/>
+                                <rect x="72" y="156" width="136" height="96" rx="10" fill="#1e293b"/>
+                                <circle cx="140" cy="204" r="24" stroke="#00f2fe" stroke-width="2.5" opacity="0.8"/>
+                                <rect x="72" y="266" width="108" height="10" rx="4" fill="#e2e8f0"/>
+                                <rect x="72" y="284" width="60" height="9" rx="4" fill="#00f2fe"/>
+                                <rect x="72" y="308" width="136" height="22" rx="8" fill="#3b82f6"/>
+                                <rect x="238" y="142" width="164" height="200" rx="14" fill="#131c31" stroke="#00f2fe" stroke-opacity="0.5"/>
+                                <rect x="252" y="156" width="136" height="96" rx="10" fill="#1e293b"/>
+                                <path d="M294 218 V194 C294 176 346 176 346 194 V218" stroke="#60a5fa" stroke-width="4"/>
+                                <rect x="284" y="196" width="72" height="36" rx="6" stroke="#00f2fe" stroke-width="2.5"/>
+                                <rect x="252" y="266" width="114" height="10" rx="4" fill="#e2e8f0"/>
+                                <rect x="252" y="284" width="54" height="9" rx="4" fill="#4ade80"/>
+                                <rect x="252" y="308" width="136" height="22" rx="8" fill="#00f2fe"/>
+                                <rect x="418" y="142" width="164" height="200" rx="14" fill="#131c31" stroke="#334155"/>
+                                <rect x="432" y="156" width="136" height="96" rx="10" fill="#1e293b"/>
+                                <polygon points="500,174 528,224 472,224" stroke="#8b5cf6" stroke-width="2.5" fill="none"/>
+                                <rect x="432" y="266" width="98" height="10" rx="4" fill="#e2e8f0"/>
+                                <rect x="432" y="284" width="66" height="9" rx="4" fill="#60a5fa"/>
+                                <rect x="432" y="308" width="136" height="22" rx="8" fill="#3b82f6"/>
+                                <defs>
+                                    <linearGradient id="bbs-bg" x1="0" y1="0" x2="640" y2="400">
+                                        <stop stop-color="#0b1124"/>
+                                        <stop offset="1" stop-color="#22194b"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="capstone-body">
+                        <span class="capstone-kicker">03 &bull; React, React Router &amp; Vite</span>
+                        <h3 class="capstone-title">Blah Blah Store — <span class="gradient-text">E-Commerce Storefront</span></h3>
+                        <p class="capstone-desc">
+                            A modern, responsive e-commerce storefront built with React, React Router, and Vite, powered by the Fake Store API with an automatic 12-item offline-safe fallback catalog. Supports category filtering, live product search, price sorting, dedicated product detail pages, Context API persistent shopping bag, and checkout preview with order confirmation.
+                        </p>
+
+                        <ul class="capstone-highlights">
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Live Fake Store API catalog + 12-item offline fallback &amp; SVG error guard</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Persistent shopping bag via React Context API synced to <code>localStorage</code></span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Dynamic <code>/product/:id</code> detail pages, search &amp; price-sort filters</span></li>
+                        </ul>
+
+                        <div class="project-tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">React Router</span>
+                            <span class="tech-tag">Vite</span>
+                            <span class="tech-tag">Context API</span>
+                            <span class="tech-tag">Fake Store API</span>
+                            <span class="tech-tag">CSS3</span>
+                        </div>
+
+                        <div class="project-actions capstone-actions">
+                            <a href="https://github.com/Mcharuni/Blah-Blah-Store" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <span class="btn btn-disabled" title="Live deployment URL not yet published in repository">
+                                <i class="fa-solid fa-clock"></i> Live Demo Coming Soon
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. Daybook (Full-Width Spotlight) -->
+                <article class="glass-card capstone-spotlight reveal" id="project-daybook">
+                    <div class="capstone-media-col">
+                        <div class="capstone-badges-overlay">
+                            <span class="project-badge status-academic">
+                                <i class="fa-solid fa-wallet"></i> Zero-Dependency Web App
+                            </span>
+                            <span class="project-badge status-completed">
+                                <i class="fa-solid fa-circle-check"></i> Completed Project
+                            </span>
+                        </div>
+                        <div class="capstone-img-frame capstone-svg-frame">
+                            <svg viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="capstone-svg-art">
+                                <rect width="640" height="400" fill="url(#dbk-bg)"/>
+                                <rect x="34" y="34" width="572" height="332" rx="18" fill="#0f172a" stroke="#00f2fe" stroke-width="1.8" opacity="0.96"/>
+                                <text x="64" y="72" fill="#f8fafc" font-size="18" font-family="Fira Code, monospace" font-weight="700">&#8377; Daybook Ledger</text>
+                                <rect x="480" y="50" width="96" height="28" rx="14" fill="#1e293b" stroke="#00f2fe" stroke-opacity="0.5"/>
+                                <text x="528" y="69" text-anchor="middle" fill="#00f2fe" font-size="11" font-family="Poppins, sans-serif" font-weight="600">Export CSV</text>
+                                <!-- KPI Cards -->
+                                <rect x="64" y="96" width="160" height="72" rx="12" fill="#131c31" stroke="#4ade80" stroke-opacity="0.5"/>
+                                <text x="80" y="120" fill="#94a3b8" font-size="11" font-family="Poppins, sans-serif">Total Inflow</text>
+                                <text x="80" y="150" fill="#4ade80" font-size="20" font-family="Fira Code, monospace" font-weight="700">&#8377;48,500</text>
+                                <rect x="240" y="96" width="160" height="72" rx="12" fill="#131c31" stroke="#f87171" stroke-opacity="0.5"/>
+                                <text x="256" y="120" fill="#94a3b8" font-size="11" font-family="Poppins, sans-serif">Total Outflow</text>
+                                <text x="256" y="150" fill="#f87171" font-size="20" font-family="Fira Code, monospace" font-weight="700">&#8377;19,200</text>
+                                <rect x="416" y="96" width="160" height="72" rx="12" fill="#131c31" stroke="#00f2fe" stroke-opacity="0.6"/>
+                                <text x="432" y="120" fill="#94a3b8" font-size="11" font-family="Poppins, sans-serif">Net Balance</text>
+                                <text x="432" y="150" fill="#00f2fe" font-size="20" font-family="Fira Code, monospace" font-weight="700">&#8377;29,300</text>
+                                <!-- Chart area -->
+                                <rect x="64" y="186" width="512" height="154" rx="14" fill="#131c31" stroke="#334155"/>
+                                <rect x="98" y="256" width="38" height="62" rx="6" fill="#4ade80" opacity="0.88"/>
+                                <rect x="164" y="226" width="38" height="92" rx="6" fill="#00f2fe" opacity="0.9"/>
+                                <rect x="230" y="274" width="38" height="44" rx="6" fill="#f87171" opacity="0.85"/>
+                                <rect x="296" y="212" width="38" height="106" rx="6" fill="#3b82f6" opacity="0.92"/>
+                                <rect x="362" y="244" width="38" height="74" rx="6" fill="#4ade80" opacity="0.8"/>
+                                <rect x="428" y="264" width="38" height="54" rx="6" fill="#f87171" opacity="0.8"/>
+                                <rect x="494" y="204" width="38" height="114" rx="6" fill="#00f2fe" opacity="0.95"/>
+                                <defs>
+                                    <linearGradient id="dbk-bg" x1="0" y1="0" x2="640" y2="400">
+                                        <stop stop-color="#051721"/>
+                                        <stop offset="1" stop-color="#0f2c3a"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="capstone-body">
+                        <span class="capstone-kicker">04 &bull; Semantic HTML5, CSS3 &amp; Vanilla ES6+</span>
+                        <h3 class="capstone-title">Daybook — <span class="gradient-text">Personal Income &amp; Expense Tracker</span></h3>
+                        <p class="capstone-desc">
+                            A lightweight, responsive personal cashflow tracker built with pure HTML5, CSS3, and Vanilla ES6+ JavaScript with zero external dependencies. Calculates live Total Inflow, Total Outflow, and Net Balance formatted in Indian Rupees (<code>&#8377;</code>, <code>en-IN</code> locale) with category tagging, filterable ledger history, LocalStorage persistence, Day/Night mode, and one-click CSV export.
+                        </p>
+
+                        <ul class="capstone-highlights">
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Live INR financial summary across 8 income &amp; expense categories</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Filterable newest-first ledger with inline validation &amp; recalculation</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span>Browser LocalStorage persistence, Day/Night mode &amp; CSV export</span></li>
+                        </ul>
+
+                        <div class="project-tech-tags">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">Vanilla JS (ES6+)</span>
+                            <span class="tech-tag">LocalStorage</span>
+                            <span class="tech-tag">CSV Export</span>
+                        </div>
+
+                        <div class="project-actions capstone-actions">
+                            <a href="https://github.com/Mcharuni/Daybook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <span class="btn btn-disabled" title="Live deployment URL not yet published in repository">
+                                <i class="fa-solid fa-clock"></i> Live Demo Coming Soon
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Other Projects I Made (From Resume + Original Portfolio) -->
+                <div class="projects-subsection-header reveal">
+                    <span class="subsection-eyebrow">Data Science, IoT &amp; Academic Work</span>
+                    <h3 class="subsection-title">Other Projects <span class="gradient-text">I Made</span></h3>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- EROP (Updated from Resume) -->
+                    <div class="glass-card project-card reveal" id="project-erop">
+                        <div class="project-img-wrapper">
+                            <svg class="project-svg-banner" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="400" height="200" fill="url(#p2-bg)"/>
+                                <path d="M50 130 Q 120 40 180 120 T 350 70" stroke="#3b82f6" stroke-width="3" fill="none"/>
+                                <circle cx="180" cy="120" r="6" fill="#00f2fe"/>
+                                <circle cx="265" cy="88" r="6" fill="#00f2fe"/>
+                                <path d="M200 60 H220 V80 H200 Z" fill="#ef4444" opacity="0.8"/>
+                                <defs>
+                                    <linearGradient id="p2-bg" x1="0" y1="0" x2="400" y2="200">
+                                        <stop stop-color="#0a1226"/>
+                                        <stop offset="1" stop-color="#182238"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <span class="project-badge status-completed">
+                                <i class="fa-solid fa-circle-check"></i> Internship Project
+                            </span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Emergency Room Overcrowding &amp; Disease Prediction (EROP)</h3>
+                            <p class="project-desc">
+                                End-to-end Python healthcare analytics system built during the OneYes InfoTech Data Science Internship to forecast ER overcrowding and hospital resource demand, with anomaly detection and trend modeling to surface early disease outbreak indicators.
+                            </p>
+
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Pandas</span>
+                                <span class="tech-tag">NumPy</span>
+                                <span class="tech-tag">Matplotlib</span>
+                                <span class="tech-tag">Scikit-Learn</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <a href="https://github.com/Mcharuni/EROP" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Baadh Suraksha (Updated from Resume) -->
+                    <div class="glass-card project-card reveal" id="project-baadh">
+                        <div class="project-img-wrapper">
+                            <svg class="project-svg-banner" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="400" height="200" fill="url(#p1-bg)"/>
+                                <circle cx="200" cy="100" r="60" stroke="#00f2fe" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
+                                <circle cx="200" cy="100" r="40" fill="#0f172a" stroke="#3b82f6" stroke-width="3"/>
+                                <path d="M190 100 L210 100 M200 90 L200 110" stroke="#00f2fe" stroke-width="3" stroke-linecap="round"/>
+                                <path d="M140 140 Q 200 110 260 140" stroke="#00f2fe" stroke-width="2" opacity="0.7"/>
+                                <defs>
+                                    <linearGradient id="p1-bg" x1="0" y1="0" x2="400" y2="200">
+                                        <stop stop-color="#0b1329"/>
+                                        <stop offset="1" stop-color="#1e293b"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <span class="project-badge status-ongoing">
+                                <i class="fa-solid fa-trophy"></i> SIH 2026 Prototype
+                            </span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Baadh Suraksha &mdash; Urban Flood &amp; Manhole Safety</h3>
+                            <p class="project-desc">
+                                Engineered an ESP32 and water-level sensor prototype for Smart India Hackathon 2026 to monitor urban drainage, forecast flood risks, and trigger automated open-manhole alerts while leading the 6-member StormSentinel team (CSE &amp; ECE).
+                            </p>
+
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">IoT</span>
+                                <span class="tech-tag">ESP32</span>
+                                <span class="tech-tag">Water Level Sensor</span>
+                                <span class="tech-tag">SIH 2026</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <a href="https://github.com/Mcharuni/Baadh_Suraksha" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Automated Event Workflow (From Resume) -->
+                    <div class="glass-card project-card reveal" id="project-n8n">
+                        <div class="project-img-wrapper">
+                            <svg class="project-svg-banner" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="400" height="200" fill="url(#pn8n-bg)"/>
+                                <rect x="46" y="76" width="76" height="48" rx="10" fill="#1e293b" stroke="#00f2fe" stroke-width="2"/>
+                                <rect x="162" y="76" width="76" height="48" rx="10" fill="#1e293b" stroke="#8b5cf6" stroke-width="2"/>
+                                <rect x="278" y="76" width="76" height="48" rx="10" fill="#1e293b" stroke="#4ade80" stroke-width="2"/>
+                                <line x1="122" y1="100" x2="162" y2="100" stroke="#00f2fe" stroke-width="2.5"/>
+                                <line x1="238" y1="100" x2="278" y2="100" stroke="#4ade80" stroke-width="2.5"/>
+                                <text x="84" y="105" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Fira Code, monospace">Forms</text>
+                                <text x="200" y="105" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Fira Code, monospace">AI Agent</text>
+                                <text x="316" y="105" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Fira Code, monospace">Gmail</text>
+                                <defs>
+                                    <linearGradient id="pn8n-bg" x1="0" y1="0" x2="400" y2="200">
+                                        <stop stop-color="#111026"/>
+                                        <stop offset="1" stop-color="#1d223f"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <span class="project-badge status-completed">
+                                <i class="fa-solid fa-robot"></i> Agentic AI Workflow
+                            </span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Automated Event Workflow</h3>
+                            <p class="project-desc">
+                                Designed an automated n8n workflow linking web forms, AI agents, and Gmail nodes to streamline event registrations and send automated participant notifications—built as part of the Agentic AI Bootcamp &amp; Hackathon (Aug 2026).
+                            </p>
+
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">n8n</span>
+                                <span class="tech-tag">AI Agents</span>
+                                <span class="tech-tag">Workflow Automation</span>
+                                <span class="tech-tag">Gmail Nodes</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <span class="btn btn-disabled btn-sm">
+                                    <i class="fa-solid fa-diagram-project"></i> n8n Automation
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Smart Hostel Issue Management System (Original Portfolio) -->
+                    <div class="glass-card project-card reveal" id="project-3">
+                        <div class="project-img-wrapper">
+                            <svg class="project-svg-banner" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="400" height="200" fill="url(#p3-bg)"/>
+                                <rect x="80" y="40" width="240" height="120" rx="8" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
+                                <circle cx="100" cy="55" r="4" fill="#ef4444"/>
+                                <circle cx="112" cy="55" r="4" fill="#eab308"/>
+                                <circle cx="124" cy="55" r="4" fill="#22c55e"/>
+                                <path d="M100 80 H250 M100 100 H200 M100 120 H280" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+                                <defs>
+                                    <linearGradient id="p3-bg" x1="0" y1="0" x2="400" y2="200">
+                                        <stop stop-color="#0d1b2a"/>
+                                        <stop offset="1" stop-color="#1b263b"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <span class="project-badge status-completed">
+                                <i class="fa-solid fa-circle-check"></i> Completed Academic Project
+                            </span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Smart Hostel Issue Management System</h3>
+                            <p class="project-desc">
+                                Smart Hostel Issue Management System is a completed full-stack academic project developed using React.js, FastAPI, and MongoDB. The application enables students to report, track, and manage hostel maintenance issues through a centralized digital platform, improving communication and issue resolution.
+                            </p>
+
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">React.js</span>
+                                <span class="tech-tag">FastAPI</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <a href="https://github.com/Mcharuni" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">Verified Achievements</span>
+                    <h2 class="section-title">Certifications & <span class="gradient-text">Courses</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="certs-grid">
+                    <!-- Cert 1: NPTEL -->
+                    <div class="glass-card cert-card reveal">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">Data Science for Engineers</h3>
+                            <span class="cert-issuer"><i class="fa-solid fa-building-columns"></i> NPTEL</span>
+                            <span class="cert-badge verified"><i class="fa-solid fa-circle-check"></i> Certified</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2: MongoDB -->
+                    <div class="glass-card cert-card reveal">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">MongoDB Skillathon Badges</h3>
+                            <span class="cert-issuer"><i class="fa-solid fa-building-columns"></i> MongoDB</span>
+                            <span class="cert-badge verified"><i class="fa-solid fa-circle-check"></i> Certified</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3: SIH 2026 -->
+                    <div class="glass-card cert-card reveal">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">Smart India Hackathon (SIH) 2026 &mdash; Team Leader</h3>
+                            <span class="cert-issuer"><i class="fa-solid fa-people-group"></i> StormSentinel (6-member team) &bull; Baadh Suraksha</span>
+                            <span class="cert-badge verified"><i class="fa-solid fa-star"></i> Hackathon Leader</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4: Agentic AI Bootcamp -->
+                    <div class="glass-card cert-card reveal">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">Agentic AI Bootcamp &amp; Hackathon (Aug 2026)</h3>
+                            <span class="cert-issuer"><i class="fa-solid fa-diagram-project"></i> 5-Day Hackathon &bull; Multi-step n8n AI Agents</span>
+                            <span class="cert-badge verified"><i class="fa-solid fa-circle-check"></i> Completed</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 5: Cyber Security -->
+                    <div class="glass-card cert-card reveal">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">Cyber Security: Essential Concepts and Applications</h3>
+                            <span class="cert-issuer"><i class="fa-solid fa-building-columns"></i> ExcelR</span>
+                            <span class="cert-badge verified"><i class="fa-solid fa-circle-check"></i> Certified</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 6: Gen AI & Agentic AI -->
+                    <div class="glass-card cert-card reveal">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-title">Gen AI &amp; Agentic AI</h3>
+                            <span class="cert-issuer"><i class="fa-solid fa-building-columns"></i> ExcelR</span>
+                            <span class="cert-badge verified"><i class="fa-solid fa-circle-check"></i> Specialized</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cert-note-banner reveal">
+                    <i class="fa-solid fa-code"></i>
+                    <span><strong>Extra-Curriculars:</strong> ACM Student Chapter Secretary (2026&ndash;2027) &amp; active DSA problem solver in Python &amp; Java on LeetCode.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">Get In Touch</span>
+                    <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information Cards -->
+                    <div class="contact-info-wrapper reveal">
+                        <div class="glass-card contact-info-card">
+                            <div class="c-info-item">
+                                <div class="c-icon-bg">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="c-text">
+                                    <h4>Email</h4>
+                                    <a href="mailto:mettemcharuni@gmail.com">mettemcharuni@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="c-info-item">
+                                <div class="c-icon-bg">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="c-text">
+                                    <h4>Phone</h4>
+                                    <a href="tel:+918341763804">+91 8341763804</a>
+                                </div>
+                            </div>
+
+                            <div class="c-info-item">
+                                <div class="c-icon-bg">
+                                    <i class="fa-brands fa-github"></i>
+                                </div>
+                                <div class="c-text">
+                                    <h4>GitHub</h4>
+                                    <a href="https://github.com/Mcharuni" target="_blank" rel="noopener noreferrer">github.com/Mcharuni</a>
+                                </div>
+                            </div>
+
+                            <div class="c-info-item">
+                                <div class="c-icon-bg">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                                <div class="c-text">
+                                    <h4>LinkedIn</h4>
+                                    <a href="https://www.linkedin.com/in/charuni-m-093a29349/" target="_blank" rel="noopener noreferrer">linkedin.com/in/charuni-m</a>
+                                </div>
+                            </div>
+
+                            <div class="c-info-item">
+                                <div class="c-icon-bg">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="c-text">
+                                    <h4>Location</h4>
+                                    <span class="c-static-val">Nellore, Andhra Pradesh, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper reveal">
+                        <form id="contact-form" class="glass-card contact-form" novalidate>
+                            <h3 class="form-heading">Send A Message</h3>
+                            
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-user"></i>
+                                    <input type="text" id="form-name" placeholder="John Doe" required>
+                                </div>
+                                <span class="error-msg" id="name-error">Please enter your name</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <input type="email" id="form-email" placeholder="john@example.com" required>
+                                </div>
+                                <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-tag"></i>
+                                    <input type="text" id="form-subject" placeholder="Project Inquiry / Opportunity" required>
+                                </div>
+                                <span class="error-msg" id="subject-error">Please enter a subject</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <div class="input-with-icon textarea-icon">
+                                    <i class="fa-solid fa-comment-dots"></i>
+                                    <textarea id="form-message" rows="5" placeholder="Write your message here..." required></textarea>
+                                </div>
+                                <span class="error-msg" id="message-error">Please enter your message</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                                <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+                                <span class="btn-loader" style="display: none;"><i class="fa-solid fa-spinner fa-spin"></i> Sending...</span>
+                            </button>
+
+                            <div id="form-status" class="form-status-msg" style="display: none;"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-glass">
+        <div class="container footer-content">
+            <div class="footer-top">
+                <a href="#home" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>MC<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-tagline">Crafting intelligent data solutions & modern web experiences.</p>
+            </div>
+
+            <div class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://github.com/Mcharuni" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/charuni-m-093a29349/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:mettemcharuni@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Designed & Developed by <span class="gradient-text">Mettem Charuni</span>. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mettem Charuni - Resume</title>
+    
+    <!-- Google Fonts: Inter & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <style>
+        /* --------------------------------------------------------------------------
+           1. Core Page & Print Setup
+           -------------------------------------------------------------------------- */
+        :root {
+            --primary-blue: #0284c7;
+            --dark-blue: #0f172a;
+            --slate-gray: #475569;
+            --light-bg: #f8fafc;
+            --border-color: #cbd5e1;
+            --text-dark: #1e293b;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark);
+            background-color: #e2e8f0;
+            line-height: 1.45;
+            font-size: 9.5pt;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .resume-page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            background: #ffffff;
+            padding: 24mm 20mm;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        @page {
+            size: A4 portrait;
+            margin: 0;
+        }
+
+        @media print {
+            body {
+                background: none;
+            }
+            .resume-page {
+                width: 100%;
+                height: 100vh;
+                margin: 0;
+                padding: 18mm 18mm;
+                box-shadow: none;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+
+        /* --------------------------------------------------------------------------
+           2. Header & QR Code Integration
+           -------------------------------------------------------------------------- */
+        .resume-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 2px solid var(--primary-blue);
+            padding-bottom: 12px;
+            margin-bottom: 14px;
+        }
+
+        .header-main {
+            flex-grow: 1;
+            padding-right: 15px;
+        }
+
+        .name {
+            font-family: 'Poppins', sans-serif;
+            font-size: 22pt;
+            font-weight: 700;
+            color: var(--dark-blue);
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+            margin-bottom: 3px;
+        }
+
+        .title {
+            font-size: 10.5pt;
+            font-weight: 600;
+            color: var(--primary-blue);
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 14px;
+            font-size: 8.8pt;
+            color: var(--slate-gray);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            text-decoration: none;
+            color: var(--slate-gray);
+        }
+
+        .contact-item i {
+            color: var(--primary-blue);
+            font-size: 8.5pt;
+        }
+
+        .contact-item a {
+            color: var(--slate-gray);
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            color: var(--primary-blue);
+        }
+
+        /* QR Code Container */
+        .qr-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: var(--light-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 6px 8px 5px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+            text-decoration: none;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+            flex-shrink: 0;
+        }
+
+        .qr-wrapper:hover {
+            border-color: var(--primary-blue);
+            transform: translateY(-1px);
+        }
+
+        .qr-code-img {
+            width: 62px;
+            height: 62px;
+            object-fit: contain;
+            image-rendering: pixelated;
+        }
+
+        .qr-label {
+            font-size: 7pt;
+            font-weight: 600;
+            color: var(--dark-blue);
+            margin-top: 3px;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            display: flex;
+            align-items: center;
+            gap: 3px;
+        }
+
+        .qr-label i {
+            color: var(--primary-blue);
+            font-size: 6.5pt;
+        }
+
+        /* --------------------------------------------------------------------------
+           3. Section Components
+           -------------------------------------------------------------------------- */
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 11pt;
+            font-weight: 700;
+            color: var(--dark-blue);
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            border-bottom: 1.5px solid var(--border-color);
+            padding-bottom: 2px;
+            margin-top: 12px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .section-title i {
+            color: var(--primary-blue);
+            font-size: 10pt;
+        }
+
+        .summary-text {
+            font-size: 9pt;
+            color: var(--slate-gray);
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        /* Experience & Education Items */
+        .item-block {
+            margin-bottom: 9px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .item-title {
+            font-size: 9.8pt;
+            font-weight: 700;
+            color: var(--dark-blue);
+        }
+
+        .item-subtitle {
+            font-size: 9pt;
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+
+        .item-date {
+            font-size: 8.5pt;
+            font-weight: 600;
+            color: var(--slate-gray);
+        }
+
+        .item-bullets {
+            margin-top: 3px;
+            margin-left: 14px;
+        }
+
+        .item-bullets li {
+            font-size: 8.8pt;
+            color: var(--slate-gray);
+            margin-bottom: 2px;
+            line-height: 1.38;
+        }
+
+        /* Skills Layout */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px 16px;
+        }
+
+        .skill-group {
+            font-size: 8.8pt;
+        }
+
+        .skill-group-title {
+            font-weight: 700;
+            color: var(--dark-blue);
+            margin-right: 4px;
+        }
+
+        .skill-list {
+            color: var(--slate-gray);
+        }
+
+        /* Certifications Pill Grid */
+        .cert-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .cert-badge {
+            font-size: 8.2pt;
+            font-weight: 500;
+            background: var(--light-bg);
+            border: 1px solid var(--border-color);
+            padding: 3px 8px;
+            border-radius: 4px;
+            color: var(--dark-blue);
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .cert-badge i {
+            color: var(--primary-blue);
+        }
+
+        /* Top Action Bar for Screen Viewing */
+        .top-action-bar {
+            max-width: 210mm;
+            margin: 15px auto 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .back-btn, .print-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 16px;
+            font-size: 9pt;
+            font-weight: 600;
+            border-radius: 20px;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+        }
+
+        .back-btn {
+            background: #ffffff;
+            color: var(--dark-blue);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .print-btn {
+            background: var(--primary-blue);
+            color: #ffffff;
+            box-shadow: 0 2px 8px rgba(2, 132, 199, 0.3);
+        }
+
+        .print-btn:hover {
+            background: #0369a1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Screen Action Bar -->
+    <div class="top-action-bar no-print">
+        <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
+        <button onclick="window.print()" class="print-btn"><i class="fa-solid fa-print"></i> Print / Save PDF</button>
+    </div>
+
+    <!-- Resume 1-Page Document Container -->
+    <div class="resume-page">
+        
+        <!-- Header Section with QR Code -->
+        <header class="resume-header">
+            <div class="header-main">
+                <h1 class="name">METTEM CHARUNI</h1>
+                <p class="title">Aspiring Data Scientist</p>
+                <p class="subtitle">Bachelor of Engineering (B.E.) &ndash; Computer Science & Engineering</p>
+                
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:mettemcharuni@gmail.com">mettemcharuni@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:+918341763804">+91 8341763804</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <a href="https://www.linkedin.com/in/charuni-m-093a29349/" target="_blank">linkedin.com/in/charuni-m</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-brands fa-github"></i>
+                        <a href="https://github.com/Mcharuni" target="_blank">github.com/Mcharuni</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Kaluvoya, Nellore District, Andhra Pradesh, India</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scannable GitHub QR Code -->
+            <a href="https://github.com/Mcharuni" target="_blank" class="qr-wrapper" title="Scan to View GitHub Profile & Portfolio">
+                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 31 31" shape-rendering="crispEdges" class="qr-code-img"><path fill="#ffffff" d="M0 0h31v31H0z"/><path stroke="#0f172a" d="M1 1.5h7m1 0h1m2 0h5m1 0h2m3 0h7M1 2.5h1m5 0h1m1 0h1m1 0h1m1 0h4m2 0h3m1 0h1m5 0h1M1 3.5h1m1 0h3m1 0h1m1 0h2m1 0h4m4 0h1m2 0h1m1 0h3m1 0h1M1 4.5h1m1 0h3m1 0h1m2 0h1m2 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1M1 5.5h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1M1 6.5h1m5 0h1m5 0h3m3 0h1m1 0h1m1 0h1m5 0h1M1 7.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 8.5h1m1 0h2m1 0h1m3 0h1m1 0h1M1 9.5h1m2 0h6m1 0h8m1 0h1m1 0h1m2 0h1m1 0h3M1 10.5h5m2 0h2m2 0h1m2 0h1m4 0h1m1 0h1m1 0h2m1 0h2M6 11.5h2m1 0h4m2 0h1m2 0h1m5 0h2m1 0h1M1 12.5h1m1 0h2m1 0h1m2 0h3m3 0h2m1 0h1m2 0h4m1 0h1m2 0h1M2 13.5h1m1 0h2m1 0h4m2 0h3m5 0h1m1 0h2m4 0h1M1 14.5h1m3 0h1m2 0h1m2 0h1m6 0h3m2 0h7M2 15.5h3m1 0h2m2 0h3m2 0h2m1 0h1m1 0h4m1 0h1m1 0h1m1 0h1M1 16.5h1m1 0h1m8 0h1m1 0h2m1 0h1m1 0h2m3 0h2m1 0h1m1 0h1M1 17.5h1m2 0h2m1 0h1m3 0h3m2 0h1m3 0h3m3 0h1M1 18.5h1m1 0h1m1 0h2m1 0h2m1 0h1m7 0h2m4 0h1m1 0h2M1 19.5h2m2 0h4m2 0h2m1 0h2m1 0h4m4 0h2m2 0h1M1 20.5h4m1 0h1m2 0h1m1 0h2m1 0h1m1 0h2m2 0h1m2 0h1m2 0h2M1 21.5h2m2 0h1m1 0h1m1 0h3m1 0h2m4 0h1m1 0h8M9 22.5h1m4 0h1m2 0h3m1 0h1m3 0h2M1 23.5h7m1 0h2m2 0h2m1 0h2m2 0h2m1 0h1m1 0h2M1 24.5h1m5 0h1m1 0h1m1 0h1m1 0h2m2 0h1m1 0h3m3 0h1m2 0h1M1 25.5h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h3m1 0h7m1 0h1M1 26.5h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m5 0h1M1 27.5h1m1 0h3m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h3M1 28.5h1m5 0h1m2 0h1m1 0h2m2 0h1m6 0h2m1 0h2m1 0h1M1 29.5h7m1 0h2m1 0h3m2 0h5m1 0h1m1 0h1"/></svg>
+                <span class="qr-label"><i class="fa-brands fa-github"></i> GitHub</span>
+            </a>
+        </header>
+
+        <!-- Professional Summary -->
+        <section>
+            <h2 class="section-title"><i class="fa-solid fa-user-check"></i> Professional Profile</h2>
+            <p class="summary-text">
+                Motivated Computer Science & Engineering student with strong practical expertise in Data Science, Machine Learning workflows, Data Analytics, and Web Application Development. Proven track record of designing IoT smart monitoring systems and predictive analytics models. Demonstrates strong analytical, problem-solving, and organizational leadership skills as PEC ACM Student Chapter Secretary.
+            </p>
+        </section>
+
+        <!-- Education Section -->
+        <section>
+            <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+            <div class="item-block">
+                <div class="item-header">
+                    <span class="item-title">Prathyusha Engineering College</span>
+                    <span class="item-date">2024 &mdash; 2028</span>
+                </div>
+                <div class="item-header">
+                    <span class="item-subtitle">Bachelor of Engineering (B.E.) &ndash; Computer Science and Engineering</span>
+                    <span class="item-date">Current CGPA: 7.81 / 10.0 (5th Semester)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Experience & Leadership -->
+        <section>
+            <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Experience & Leadership</h2>
+            
+            <div class="item-block">
+                <div class="item-header">
+                    <span class="item-title">Data Science Intern</span>
+                    <span class="item-date">Ongoing Internship (Expected: Aug 10)</span>
+                </div>
+                <div class="item-subtitle">Data Analytics & Machine Learning Focus</div>
+                <ul class="item-bullets">
+                    <li>Performing automated Data Cleaning, feature scaling, and preprocessing pipelines on raw datasets.</li>
+                    <li>Conducting Exploratory Data Analysis (EDA) and constructing Machine Learning model evaluation benchmarks.</li>
+                    <li>Designing interactive Data Visualizations to present key data insights to technical stakeholders.</li>
+                </ul>
+            </div>
+
+            <div class="item-block">
+                <div class="item-header">
+                    <span class="item-title">ACM Secretary</span>
+                    <span class="item-date">2026 &mdash; 2027</span>
+                </div>
+                <div class="item-subtitle">PEC ACM Student Chapter</div>
+                <ul class="item-bullets">
+                    <li>Spearheading technical events, coding hackathons, and workshops for 200+ student chapter members.</li>
+                    <li>Coordinating student developer activities, collaborative learning programs, and technical peer mentorship.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Technical Projects -->
+        <section>
+            <h2 class="section-title"><i class="fa-solid fa-diagram-project"></i> Key Technical Projects</h2>
+            
+            <div class="item-block">
+                <div class="item-header">
+                    <span class="item-title">Harmless Automatic Manhole System <span style="font-size: 8pt; font-weight: 500; color: #d97706;">[Ongoing IoT Project]</span></span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Developing an IoT smart drainage monitoring system using ESP32 microcontrollers and water level sensors to detect rising water levels during heavy rainfall and prevent urban flooding hazards.</li>
+                </ul>
+            </div>
+
+            <div class="item-block">
+                <div class="item-header">
+                    <span class="item-title">Emergency Room Overcrowding Prediction <span style="font-size: 8pt; font-weight: 500; color: #0284c7;">[Ongoing Internship Project]</span></span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Building predictive Machine Learning models using Python, Pandas, and NumPy to forecast ER overcrowding from historical healthcare datasets, optimizing hospital resource management.</li>
+                </ul>
+            </div>
+
+            <div class="item-block">
+                <div class="item-header">
+                    <span class="item-title">Smart Hostel Issue Management System <span style="font-size: 8pt; font-weight: 500; color: #16a34a;">[Academic Project]</span></span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Engineered a full-stack digital management system with React.js, FastAPI, and MongoDB allowing students to report, track, and resolve hostel maintenance issues efficiently.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Skills Summary -->
+        <section>
+            <h2 class="section-title"><i class="fa-solid fa-code"></i> Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <span class="skill-group-title">Languages:</span>
+                    <span class="skill-list">Python, Java, SQL, JavaScript, HTML5, CSS3</span>
+                </div>
+                <div class="skill-group">
+                    <span class="skill-group-title">Web & API:</span>
+                    <span class="skill-list">React.js, FastAPI, REST APIs, Glassmorphism UI</span>
+                </div>
+                <div class="skill-group">
+                    <span class="skill-group-title">Data Science:</span>
+                    <span class="skill-list">Pandas, NumPy, Machine Learning, EDA, Data Cleaning</span>
+                </div>
+                <div class="skill-group">
+                    <span class="skill-group-title">Databases & Tools:</span>
+                    <span class="skill-list">SQL, MongoDB, Git, GitHub, Antigravity IDE</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section>
+            <h2 class="section-title"><i class="fa-solid fa-award"></i> Certifications</h2>
+            <div class="cert-list">
+                <span class="cert-badge"><i class="fa-solid fa-leaf"></i> MongoDB Skillathon (Issued by: MongoDB)</span>
+                <span class="cert-badge"><i class="fa-solid fa-shield-halved"></i> Cyber Security: Essential Concepts and Applications (Issued by: ExcelR)</span>
+                <span class="cert-badge"><i class="fa-solid fa-robot"></i> Gen AI & Agentic AI (Issued by: ExcelR)</span>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
