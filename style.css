@@ -192,7 +192,7 @@ button, input, textarea {
 .glass-card:hover {
     border-color: var(--glass-border-hover);
     box-shadow: 0 12px 40px 0 rgba(0, 242, 254, 0.15);
-    transform: translateY(-4px);
+    transform: translateY(-2px);
 }
 
 /* Gradient Text */
@@ -1820,13 +1820,14 @@ button, input, textarea {
 .capstone-preview-img {
     width: 100%;
     height: auto;
-    object-fit: contain;
+    object-fit: cover;
+    object-position: top center;
     display: block;
-    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .capstone-spotlight:hover .capstone-preview-img {
-    transform: scale(1.025);
+    transform: scale(1.015);
 }
 
 .capstone-badges-overlay {

@@ -392,22 +392,22 @@ function initTiltEffects() {
     const tiltCards = document.querySelectorAll('.glass-card, .profile-card');
 
     tiltCards.forEach(card => {
+        const isWideSpotlight = card.classList.contains('capstone-spotlight');
+        const maxTilt = isWideSpotlight ? 0.9 : 1.8;
+
         card.addEventListener('mousemove', (e) => {
             const rect = card.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
+            const nx = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+            const ny = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
 
-            const centerX = rect.width / 2;
-            const centerY = rect.height / 2;
+            const rotateX = (-ny * maxTilt).toFixed(2);
+            const rotateY = (nx * maxTilt).toFixed(2);
 
-            const rotateX = (y - centerY) / 25;
-            const rotateY = (centerX - x) / 25;
-
-            card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+            card.style.transform = `perspective(1200px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-2px)`;
         });
 
         card.addEventListener('mouseleave', () => {
-            card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)`;
+            card.style.transform = 'perspective(1200px) rotateX(0deg) rotateY(0deg) translateY(0px)';
         });
     });
 }
